@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MobiTech | Premium Mobile Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600 tracking-tight">MOBI<span class="text-gray-800">TECH</span></h1>
+      <div class="hidden md:flex space-x-8 font-medium text-gray-600">
+        <a href="#" class="hover:text-blue-600">iPhone</a>
+        <a href="#" class="hover:text-blue-600">Samsung</a>
+        <a href="#" class="hover:text-blue-600">Google Pixel</a>
+        <a href="#" class="hover:text-blue-600">Accessories</a>
+      </div>
+      <div class="flex items-center space-x-5">
+        <i class="fa-solid fa-magnifying-glass cursor-pointer" id="searchIcon"></i>
+        <div class="relative">
+          <i class="fa-solid fa-cart-shopping cursor-pointer" id="cartIcon"></i>
+          <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full h-4 w-4 flex items-center justify-center" id="cartCount">0</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-gradient-to-r from-gray-900 to-blue-900 text-white py-20 px-4 text-center">
+    <h2 class="text-4xl md:text-6xl font-extrabold mb-4">The Future in Your Hands.</h2>
+    <p class="text-gray-300 text-lg mb-8">Get the latest flagship devices with 2-year extended warranty.</p>
+    <button class="bg-blue-500 hover:bg-blue-600 px-8 py-3 rounded-full font-bold transition">Shop New Arrivals</button>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <input type="text" id="searchInput" placeholder="Search products..." class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+    </div>
+
+    <h3 class="text-2xl font-bold mb-8 text-gray-800 border-b-2 border-blue-500 w-fit">Featured Devices</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Product cards will be dynamically loaded here -->
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-400 py-10 text-center">
+    <p>&copy; 2024 MobiTech Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
